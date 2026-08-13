@@ -1,0 +1,1020 @@
+```css
+/* =====================================================
+   CONFIGURACIÓN GENERAL
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+
+    background: #fff7f9;
+
+    color: #3d2730;
+
+    transition:
+        background 0.5s,
+        color 0.5s;
+
+    overflow-x: hidden;
+}
+
+button,
+a {
+    font-family: inherit;
+}
+
+
+/* =====================================================
+   BOTONES SUPERIORES
+===================================================== */
+
+.controles {
+    position: fixed;
+
+    top: 20px;
+    right: 20px;
+
+    display: flex;
+
+    gap: 10px;
+
+    z-index: 1000;
+}
+
+.controles button {
+    border: none;
+
+    padding: 11px 17px;
+
+    border-radius: 50px;
+
+    background: rgba(217, 79, 112, 0.95);
+
+    color: white;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 25px rgba(100, 30, 50, 0.2);
+
+    transition: 0.3s;
+}
+
+.controles button:hover {
+    transform: translateY(-3px);
+}
+
+
+/* =====================================================
+   PORTADA
+===================================================== */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 40px 25px;
+
+    background:
+        linear-gradient(
+            rgba(255, 224, 233, 0.82),
+            rgba(255, 245, 248, 0.92)
+        ),
+        url("imagenes/foto1.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+}
+
+.hero-contenido {
+    max-width: 850px;
+
+    animation: aparecer 1.5s ease;
+}
+
+.pequeno {
+    font-size: 18px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: "Dancing Script", cursive;
+
+    font-size: clamp(55px, 8vw, 100px);
+
+    line-height: 1;
+
+    margin-bottom: 30px;
+}
+
+.subtitulo {
+    max-width: 650px;
+
+    margin: auto;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+}
+
+.boton {
+    display: inline-block;
+
+    border: none;
+
+    margin-top: 30px;
+
+    padding: 14px 30px;
+
+    border-radius: 50px;
+
+    background: #d94f70;
+
+    color: white;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.boton:hover {
+    transform: translateY(-5px);
+
+    background: #b93659;
+
+    box-shadow:
+        0 10px 30px rgba(185, 54, 89, 0.25);
+}
+
+.boton.grande {
+    font-size: 17px;
+
+    padding: 17px 35px;
+}
+
+
+/* =====================================================
+   SECCIONES
+===================================================== */
+
+section {
+    padding: 110px 7%;
+}
+
+.etiqueta {
+    color: #d94f70;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-family: "Dancing Script", cursive;
+
+    font-size: clamp(42px, 6vw, 65px);
+
+    margin-bottom: 30px;
+}
+
+
+/* =====================================================
+   HISTORIA
+===================================================== */
+
+.historia {
+    max-width: 850px;
+
+    margin: auto;
+
+    text-align: center;
+}
+
+.texto {
+    font-size: 17px;
+
+    line-height: 2;
+
+    margin-bottom: 15px;
+}
+
+
+/* =====================================================
+   CONTADOR
+===================================================== */
+
+.contador-seccion {
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffe4ec,
+            #fff7fa
+        );
+}
+
+.contador {
+    max-width: 900px;
+
+    margin: 40px auto 0;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.tiempo {
+    padding: 30px 15px;
+
+    background: rgba(255,255,255,0.8);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 40px rgba(120, 50, 70, 0.1);
+}
+
+.tiempo span {
+    display: block;
+
+    font-size: 45px;
+
+    font-weight: 600;
+
+    color: #d94f70;
+}
+
+.tiempo small {
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   GALERÍA
+===================================================== */
+
+.galeria {
+    text-align: center;
+
+    background: white;
+}
+
+.fotos {
+    max-width: 1200px;
+
+    margin: 50px auto 0;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 35px;
+}
+
+.foto {
+    overflow: hidden;
+
+    border-radius: 25px;
+
+    background: white;
+
+    box-shadow:
+        0 15px 40px rgba(120, 50, 70, 0.12);
+
+    cursor: pointer;
+
+    transition: 0.4s;
+}
+
+.foto:hover {
+    transform: translateY(-8px);
+}
+
+.foto img {
+    width: 100%;
+
+    height: 400px;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition: 0.5s;
+}
+
+.foto:hover img {
+    transform: scale(1.05);
+}
+
+.descripcion {
+    padding: 22px;
+}
+
+.descripcion h3 {
+    font-family: "Dancing Script", cursive;
+
+    font-size: 30px;
+
+    margin-bottom: 5px;
+}
+
+.descripcion p {
+    color: #806871;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   VISOR DE FOTOS
+===================================================== */
+
+.visor {
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 30px;
+
+    background: rgba(20, 10, 15, 0.92);
+
+    z-index: 2000;
+}
+
+.visor.activo {
+    display: flex;
+}
+
+.visor img {
+    max-width: 90%;
+
+    max-height: 85vh;
+
+    border-radius: 20px;
+
+    object-fit: contain;
+}
+
+.cerrar {
+    position: absolute;
+
+    top: 20px;
+
+    right: 35px;
+
+    color: white;
+
+    font-size: 50px;
+
+    cursor: pointer;
+}
+
+
+/* =====================================================
+   LÍNEA DEL TIEMPO
+===================================================== */
+
+.timeline {
+    background: #fff7f9;
+
+    text-align: center;
+}
+
+.linea {
+    max-width: 800px;
+
+    margin: 60px auto 0;
+
+    text-align: left;
+}
+
+.evento {
+    display: flex;
+
+    gap: 25px;
+
+    margin-bottom: 45px;
+}
+
+.punto {
+    min-width: 60px;
+
+    height: 60px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: white;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 10px 25px rgba(120, 50, 70, 0.12);
+
+    font-size: 24px;
+}
+
+.evento-contenido {
+    padding: 10px 0;
+}
+
+.evento-contenido span {
+    color: #d94f70;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+}
+
+.evento-contenido h3 {
+    font-family: "Dancing Script", cursive;
+
+    font-size: 32px;
+
+    margin: 5px 0;
+}
+
+.evento-contenido p {
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   CARTA
+===================================================== */
+
+.carta {
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffe4ec,
+            #fff7fa
+        );
+}
+
+.sobre {
+    max-width: 300px;
+
+    margin: auto;
+
+    padding: 50px 30px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 20px 50px rgba(120, 50, 70, 0.12);
+
+    transition: 0.4s;
+}
+
+.sobre:hover {
+    transform: translateY(-8px);
+}
+
+.sobre-tapa {
+    font-size: 80px;
+
+    margin-bottom: 15px;
+}
+
+.sobre-texto {
+    color: #d94f70;
+
+    font-weight: 500;
+}
+
+.carta-contenido {
+    max-width: 700px;
+
+    margin: 50px auto 0;
+
+    padding: 55px 45px;
+
+    background: rgba(255,255,255,0.9);
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 20px 50px rgba(120, 50, 70, 0.12);
+
+    animation: aparecer 0.7s ease;
+}
+
+.carta-contenido p:not(.etiqueta):not(.firma) {
+    line-height: 2;
+
+    margin-bottom: 20px;
+}
+
+.firma {
+    font-family: "Dancing Script", cursive;
+
+    color: #d94f70;
+
+    font-size: 38px;
+
+    margin-top: 35px;
+}
+
+.oculto {
+    display: none !important;
+}
+
+
+/* =====================================================
+   RAZONES
+===================================================== */
+
+.razones {
+    text-align: center;
+
+    background: white;
+}
+
+.razones-grid {
+    max-width: 1100px;
+
+    margin: 50px auto 0;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.razon {
+    padding: 35px 25px;
+
+    border-radius: 25px;
+
+    background: #fff7f9;
+
+    font-size: 30px;
+
+    transition: 0.3s;
+}
+
+.razon:hover {
+    transform: translateY(-7px);
+}
+
+.razon h3 {
+    font-family: "Dancing Script", cursive;
+
+    font-size: 30px;
+
+    margin: 12px 0 5px;
+}
+
+.razon p {
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    color: #806871;
+}
+
+
+/* =====================================================
+   FRASES
+===================================================== */
+
+.frases {
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f4,
+            #ffe1ea
+        );
+}
+
+.frases h2 {
+    max-width: 800px;
+
+    margin: 0 auto;
+}
+
+
+/* =====================================================
+   PREGUNTA
+===================================================== */
+
+.pregunta {
+    text-align: center;
+
+    background: white;
+}
+
+#mensajeAmor {
+    margin-top: 30px;
+
+    font-family: "Dancing Script", cursive;
+
+    font-size: 35px;
+
+    color: #d94f70;
+
+    opacity: 0;
+}
+
+#mensajeAmor.mostrar {
+    animation: aparecer 1s forwards;
+}
+
+
+/* =====================================================
+   SORPRESA
+===================================================== */
+
+.sorpresa {
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffe4ec,
+            #fff7fa
+        );
+}
+
+.regalo {
+    border: none;
+
+    width: 120px;
+
+    height: 120px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    font-size: 60px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 15px 40px rgba(120, 50, 70, 0.15);
+
+    transition: 0.4s;
+}
+
+.regalo:hover {
+    transform:
+        scale(1.1)
+        rotate(5deg);
+}
+
+.mensaje-regalo {
+    max-width: 600px;
+
+    margin: 40px auto 0;
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    background: white;
+
+    animation: aparecer 0.8s ease;
+}
+
+.mensaje-regalo h3 {
+    font-family: "Dancing Script", cursive;
+
+    color: #d94f70;
+
+    font-size: 35px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+    padding: 80px 20px;
+
+    text-align: center;
+
+    background: #351d27;
+
+    color: white;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    opacity: 0.7;
+}
+
+.corazon-final {
+    font-size: 35px;
+
+    margin-top: 20px;
+}
+
+
+/* =====================================================
+   CORAZONES FLOTANTES
+===================================================== */
+
+.corazones span {
+    position: fixed;
+
+    bottom: -50px;
+
+    z-index: 5;
+
+    font-size: 25px;
+
+    pointer-events: none;
+
+    opacity: 0;
+
+    animation: subir 10s linear infinite;
+}
+
+.corazones span:nth-child(1) {
+    left: 10%;
+    animation-delay: 1s;
+}
+
+.corazones span:nth-child(2) {
+    left: 25%;
+    animation-delay: 4s;
+}
+
+.corazones span:nth-child(3) {
+    left: 40%;
+    animation-delay: 2s;
+}
+
+.corazones span:nth-child(4) {
+    left: 55%;
+    animation-delay: 6s;
+}
+
+.corazones span:nth-child(5) {
+    left: 70%;
+    animation-delay: 3s;
+}
+
+.corazones span:nth-child(6) {
+    left: 85%;
+    animation-delay: 5s;
+}
+
+.corazones span:nth-child(7) {
+    left: 95%;
+    animation-delay: 7s;
+}
+
+@keyframes subir {
+
+    0% {
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.7;
+    }
+
+    100% {
+        transform:
+            translateY(-110vh)
+            rotate(360deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* =====================================================
+   ANIMACIONES
+===================================================== */
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* =====================================================
+   MODO NOCHE
+===================================================== */
+
+body.noche {
+    background: #171116;
+
+    color: #f8e8ed;
+}
+
+body.noche .galeria,
+body.noche .razones,
+body.noche .pregunta {
+    background: #21181e;
+}
+
+body.noche .historia,
+body.noche .timeline {
+    background: #171116;
+}
+
+body.noche .tiempo,
+body.noche .razon,
+body.noche .sobre,
+body.noche .carta-contenido,
+body.noche .mensaje-regalo {
+    background: #2c2027;
+
+    color: #f8e8ed;
+}
+
+body.noche .contador-seccion,
+body.noche .carta,
+body.noche .sorpresa {
+    background:
+        linear-gradient(
+            135deg,
+            #291c24,
+            #171116
+        );
+}
+
+body.noche .hero {
+    background:
+        linear-gradient(
+            rgba(25, 15, 20, 0.8),
+            rgba(25, 15, 20, 0.92)
+        ),
+        url("imagenes/foto1.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 800px) {
+
+    section {
+        padding: 80px 6%;
+    }
+
+    .contador {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .fotos {
+        grid-template-columns: 1fr;
+    }
+
+    .razones-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .controles {
+        top: 12px;
+
+        right: 12px;
+    }
+
+    .controles button {
+        padding: 9px 12px;
+
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 90vh;
+    }
+
+    h1 {
+        font-size: 58px;
+    }
+
+    .subtitulo {
+        font-size: 15px;
+    }
+
+    .contador {
+        grid-template-columns: 1fr 1fr;
+
+        gap: 12px;
+    }
+
+    .tiempo {
+        padding: 20px 10px;
+    }
+
+    .tiempo span {
+        font-size: 35px;
+    }
+
+    .razones-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .carta-contenido {
+        padding: 35px 22px;
+    }
+
+    .evento {
+        gap: 15px;
+    }
+
+    .punto {
+        min-width: 48px;
+
+        height: 48px;
+
+        font-size: 18px;
+    }
+
+    .evento-contenido h3 {
+        font-size: 27px;
+    }
+
+}
+```
